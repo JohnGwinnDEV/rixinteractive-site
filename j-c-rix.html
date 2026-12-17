@@ -10,7 +10,7 @@
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://rixinteractive.com/j-c-rix.html">
   <meta property="og:description" content="Meet J. C. Rix, the infrastructure engineer behind Awakening Ley Lines and Chronicles: The Learning Rift. Explore his novels, the Chronicle game and Project LYRA.">
-  <meta property="og:image" content="https://rixinteractive.com/AwakeningLeyLines.png">
+  <meta property="og:image" content="https://rixinteractive.com/j-c-rix.webp">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -25,6 +25,7 @@
     },
     {
       "@type": "Person",
+      "image": "https://rixinteractive.com/j-c-rix.webp",
       "@id": "https://rixinteractive.com/#author",
       "name": "J. C. Rix",
       "url": "https://rixinteractive.com/j-c-rix.html",
@@ -79,17 +80,14 @@
     h3 { font-size: 1.65rem }
     p { color: #c2cfe0; max-width: 65ch }
     .lead { color: #fff; font: 1.48rem/1.45 Georgia,serif }
-    .covers { display: flex; justify-content: center; align-items: center; padding: 8% 0 }
-    .covers a { width: 46%; transform: rotate(-7deg) }
-    .covers a + a { margin-left: -8%; transform: rotate(7deg) translateY(4%) }
-    .covers a:is(:hover,:focus-visible) { z-index: 1 }
+    .portrait { width: min(100%, 390px); justify-self: center; height: auto; border: 1px solid #496984; border-radius: 1rem }
+    .cover { display: block; width: min(52%, 174px); margin: 0 auto 1.5rem }
     img { width: 100%; display: block; border-radius: .3rem; box-shadow: 0 18px 32px #0009 }
     .pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 2rem }
     article { padding: clamp(1.2rem,3vw,2rem); background: #0d192b; border: 1px solid #233952; border-radius: 1rem }
     article a { display: inline-block; margin-right: 1rem }
     @media(max-width: 760px) {
       header, .pair { grid-template-columns: 1fr; gap: 1.5rem }
-      .covers { width: min(100%,390px); margin: auto }
       nav, footer { font-size: .94rem; column-gap: 1rem }
     }
   </style>
@@ -111,15 +109,13 @@
         <p>Take a ley line. If the magic it carries is finite, someone has to decide who gets to use it. In <em>Awakening Ley Lines</em>, that decision reaches right into the family home.</p>
         <a href="#books">Explore the novels ↓</a>
       </div>
-      <div class="covers">
-        <a href="chronicles-the-learning-rift.html"><img src="cover.png" alt="Explore Chronicles: The Learning Rift"></a>
-        <a href="awakening-ley-lines.html"><img src="AwakeningLeyLines.png" alt="Explore Awakening Ley Lines"></a>
-      </div>
+      <img class="portrait" src="j-c-rix.webp" width="1086" height="1448" alt="J. C. Rix">
     </header>
     <section id="books">
       <h2>The novels</h2>
       <div class="pair">
         <article>
+          <a class="cover" href="awakening-ley-lines.html"><img src="AwakeningLeyLines.png" alt="Explore Awakening Ley Lines"></a>
           <small>Science fantasy</small>
           <h3>Awakening Ley Lines</h3>
           <p>Richard Graye wakes in a vault beneath Antarctica. What he finds under the ice draws him into an ancient struggle over the energy that keeps magic alive.</p>
@@ -127,6 +123,7 @@
           <a href="https://www.amazon.com/dp/B0HB18STLB">View on Amazon ↗</a>
         </article>
         <article>
+          <a class="cover" href="chronicles-the-learning-rift.html"><img src="cover.png" alt="Explore Chronicles: The Learning Rift"></a>
           <small>Science fiction</small>
           <h3>Chronicles: The Learning Rift</h3>
           <p>As the infrastructure holding civilization together begins to fail, the people trying to rebuild face a deceptively simple question. What do you bring back online first?</p>
