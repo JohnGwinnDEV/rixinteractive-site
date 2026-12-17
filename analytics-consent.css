@@ -1,0 +1,32 @@
+#rix-settings, #rix-choice button {
+  background: #10223a;
+  color: #eef6ff;
+  border: 1px solid #79c9ee;
+  border-radius: .5rem;
+  padding: .65rem 1rem;
+  font: 1rem system-ui, sans-serif;
+  cursor: pointer;
+}
+#rix-settings:not([hidden]) { display: block; margin: 1rem auto 2rem; }
+#rix-choice {
+  position: fixed;
+  z-index: 10000;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(36rem, 92vw);
+  max-height: 75vh;
+  overflow: auto;
+  padding: 1.2rem;
+  box-sizing: border-box;
+  border: 1px solid #79c9ee;
+  border-radius: 1rem;
+  background: #091321;
+  color: #eef6ff;
+  box-shadow: 0 8px 36px #0009;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+#rix-choice[hidden] { display: none; }
+#rix-choice p { color: inherit; margin: .6rem 0; }
+#rix-choice button { margin: .25rem .5rem .25rem 0; }
+#rix-choice button:hover, #rix-settings:hover { background: #25476a; }

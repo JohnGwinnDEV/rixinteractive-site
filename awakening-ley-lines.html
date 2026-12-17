@@ -613,6 +613,8 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="/analytics-consent.css">
+  <script defer src="/analytics-consent.js"></script>
 </head>
 
 <body>
@@ -1284,6 +1286,13 @@
 
     </footer>
 
+  </div>
+  <button hidden id="rix-settings" aria-controls="rix-choice">Analytics settings</button>
+  <div hidden id="rix-choice" role="region" aria-label="Analytics cookies" tabindex="-1">
+    <strong>Allow analytics cookies?</strong>
+    <p>With your permission, we use Google Analytics to see which pages readers visit and which links they follow. You can change your choice in Analytics settings at the bottom of any page.</p>
+    <button value="yes">Allow analytics</button>
+    <button value="no">Decline</button>
   </div>
 </body>
 </html>
