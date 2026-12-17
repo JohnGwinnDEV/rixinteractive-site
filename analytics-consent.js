@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const key = 'rix:analytics:v1';
-  const id = 'GTM-PMBZQCFS';
+  const id = 'G-R138PHHMTL';
   const panel = document.getElementById('rix-choice');
   const settings = document.getElementById('rix-settings');
   let active = false;
@@ -22,7 +22,8 @@
       ad_user_data: 'denied',
       ad_personalization: 'denied'
     });
-    queue.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    window.gtag = gtag;
+    gtag('js', new Date());
     const tag = document.createElement('script');
     tag.async = true;
     tag.src = 'https://www.googletagmanager.com/gtm.js?id=' + id;
@@ -32,6 +33,8 @@
   function apply(choice) {
     if (choice === 'yes') enable();
     else if (active) {
+      window['ga-disable-' + id] = true;
+      window.gtag('consent', 'update', { analytics_storage: 'denied' });
       let cookies = '';
       try { cookies = document.cookie; } catch { /* Cookies blocked. */ }
       for (const item of cookies.split(';')) {
