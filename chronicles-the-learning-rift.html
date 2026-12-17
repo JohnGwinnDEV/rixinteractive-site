@@ -53,6 +53,8 @@
     aside { border-top:1px solid #ffffff26; padding-top:1.25rem; margin-top:2rem }
     @media(max-width:720px) { main { display:flex; flex-direction:column; gap:2rem } img { width:min(65%,240px) } nav { font-size:.95rem } }
   </style>
+  <link rel="stylesheet" href="/analytics-consent.css">
+  <script defer src="/analytics-consent.js"></script>
 </head>
 <body>
   <nav><a href="/">Rix Interactive</a><a href="/#books">All books</a></nav>
@@ -71,5 +73,12 @@
       </aside>
     </article>
   </main>
+  <button hidden id="rix-settings" aria-controls="rix-choice">Analytics settings</button>
+  <div hidden id="rix-choice" role="region" aria-label="Analytics cookies" tabindex="-1">
+    <strong>Allow analytics cookies?</strong>
+    <p>With your permission, we use Google Analytics to see which pages readers visit and which links they follow. You can change your choice in Analytics settings at the bottom of any page.</p>
+    <button value="yes">Allow analytics</button>
+    <button value="no">Decline</button>
+  </div>
 </body>
 </html>
