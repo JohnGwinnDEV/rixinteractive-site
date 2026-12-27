@@ -59,14 +59,28 @@
     aside { border-left: 3px solid #95e2ff; padding-left: 1.4rem; margin: 2.6rem 0; font: 1.05rem/1.65 system-ui,sans-serif }
     aside a { display: inline-block; margin-right: 1rem }
   </style>
+  <link rel="stylesheet" href="/studio.css">
+  <script defer src="/studio.js"></script>
 </head>
-<body>
-  <nav aria-label="Primary">
-    <a href="/">Rix Interactive</a>
-    <a href="awakening-ley-lines.html">Awakening Ley Lines</a>
-    <a href="j-c-rix.html">About the author</a>
-  </nav>
-  <main>
+<body class="rix">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="mast" id="top">
+    <a class="wordmark" href="/" aria-label="Rix Interactive home">
+      <svg width="33" height="36" viewBox="0 0 34 36" aria-hidden="true"><path fill="#91e5ff" d="M2 3h17a11 11 0 0 1 3 22l10 9h-9L10 20h9a5.5 5.5 0 0 0 0-11H2Z"/><path fill="#fff" d="M2 14h6v20H2z"/></svg>
+      <b>RIX</b> Interactive
+    </a>
+    <button type="button" hidden aria-controls="site-menu" aria-expanded="false">Menu ☰</button>
+    <nav id="site-menu" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="lyra-philosophy.html">LYRA</a>
+      <a href="chronicle.html">Interactive</a>
+      <a href="journal.html" aria-current="location">Journal</a>
+      <a href="j-c-rix.html">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <main id="main" class="reading">
     <article>
       <header>
         <a href="/#explore-ley-lines">Explore the Ley Lines</a>
@@ -116,15 +130,17 @@
       </div>
     </article>
   </main>
-  <footer id="contact">
-    <strong>Connect with J. C. Rix</strong>
+  <div class="endbar" role="contentinfo" id="contact">
+    <strong>© 2026 Rix Interactive</strong>
+    <a href="j-c-rix.html">J. C. Rix</a>
     <a href="https://www.instagram.com/jcrixauthor/">Instagram ↗</a>
-    <a href="mailto:jcrixauthor@gmail.com">Email the author</a>
-  </footer>
+    <a href="mailto:jcrixauthor@gmail.com">jcrixauthor@gmail.com</a>
+    <a href="privacy.html">Privacy</a>
+  </div>
   <button hidden id="rix-settings" aria-controls="rix-choice">Analytics settings</button>
   <div hidden id="rix-choice" role="region" aria-label="Analytics cookies" tabindex="-1">
     <strong>Allow analytics cookies?</strong>
-    <p>With your permission, we use Google Analytics to see which pages readers visit and which links they follow. You can change your choice in Analytics settings at the bottom of any page.</p>
+    <p>With your permission, we use Google Analytics to see which pages readers visit and which links they follow. Change your choice anytime in Analytics settings. <a href="privacy.html">Privacy details</a></p>
     <button value="yes">Allow analytics</button>
     <button value="no">Decline</button>
   </div>

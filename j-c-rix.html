@@ -91,15 +91,28 @@
       nav, footer { font-size: .94rem; column-gap: 1rem }
     }
   </style>
+  <link rel="stylesheet" href="/studio.css">
+  <script defer src="/studio.js"></script>
 </head>
-<body>
-  <nav aria-label="Primary">
-    <a href="/">Rix Interactive</a>
-    <a href="#books">Books</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </nav>
-  <main>
+<body class="rix">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="mast" id="top">
+    <a class="wordmark" href="/" aria-label="Rix Interactive home">
+      <svg width="33" height="36" viewBox="0 0 34 36" aria-hidden="true"><path fill="#91e5ff" d="M2 3h17a11 11 0 0 1 3 22l10 9h-9L10 20h9a5.5 5.5 0 0 0 0-11H2Z"/><path fill="#fff" d="M2 14h6v20H2z"/></svg>
+      <b>RIX</b> Interactive
+    </a>
+    <button type="button" hidden aria-controls="site-menu" aria-expanded="false">Menu ☰</button>
+    <nav id="site-menu" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="lyra-philosophy.html">LYRA</a>
+      <a href="chronicle.html">Interactive</a>
+      <a href="journal.html">Journal</a>
+      <a href="j-c-rix.html" aria-current="page">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <main id="main" class="reading">
     <header>
       <div>
         <small>Author &amp; infrastructure engineer</small>
@@ -128,9 +141,15 @@
           <h3>Chronicles: The Learning Rift</h3>
           <p>As the infrastructure holding civilization together begins to fail, the people trying to rebuild face a deceptively simple question. What do you bring back online first?</p>
           <a href="chronicles-the-learning-rift.html">Explore the book</a>
+          <a href="https://www.amazon.com/dp/B0G21RZJ2W">View on Amazon ↗</a>
         </article>
       </div>
       <p><a href="https://youtu.be/2Irl2fFkMjc">Watch The Ice Vault teaser on YouTube ↗</a></p>
+    </section>
+    <section aria-labelledby="nonfiction">
+      <h2 id="nonfiction">The LYRA books</h2>
+      <p>Three perspectives on how intelligent systems can help people exercise their own judgment.</p>
+      <ul><li><a href="the-lyra-operating-manual.html">The LYRA Operating Manual</a></li><li><a href="experience-architecture.html">Experience Architecture</a></li><li><a href="cognitive-architecture.html">Cognitive Architecture</a></li></ul>
     </section>
     <section aria-labelledby="essay">
       <small>Explore the Ley Lines</small>
@@ -143,25 +162,27 @@
         <div>
           <h3>Chronicle</h3>
           <p>In this game in development, Rix puts the recovery decisions in the player’s hands. Players solve technical puzzles to help retrain an AI and restore a damaged world.</p>
-          <a href="/#chronicles">Explore the game project</a>
+          <a href="chronicle.html">Explore the game project</a>
         </div>
         <div>
           <h3>Project LYRA</h3>
           <p>How should an AI respond when new evidence contradicts something it remembers? Rix is building LYRA to explore how memory, reasoning and reflection can work together.</p>
-          <a href="/#projects">Explore Rix Interactive projects</a>
+          <a href="lyra-philosophy.html">Explore LYRA’s philosophy</a>
         </div>
       </div>
     </section>
   </main>
-  <footer id="contact">
-    <strong>Connect with J. C. Rix</strong>
+  <div class="endbar" role="contentinfo" id="contact">
+    <strong>© 2026 Rix Interactive</strong>
+    <a href="j-c-rix.html">J. C. Rix</a>
     <a href="https://www.instagram.com/jcrixauthor/">Instagram ↗</a>
-    <a href="mailto:jcrixauthor@gmail.com">Email the author</a>
-  </footer>
+    <a href="mailto:jcrixauthor@gmail.com">jcrixauthor@gmail.com</a>
+    <a href="privacy.html">Privacy</a>
+  </div>
   <button hidden id="rix-settings" aria-controls="rix-choice">Analytics settings</button>
   <div hidden id="rix-choice" role="region" aria-label="Analytics cookies" tabindex="-1">
     <strong>Allow analytics cookies?</strong>
-    <p>With your permission, we use Google Analytics to see which pages readers visit and which links they follow. You can change your choice in Analytics settings at the bottom of any page.</p>
+    <p>With your permission, we use Google Analytics to see which pages readers visit and which links they follow. Change your choice anytime in Analytics settings. <a href="privacy.html">Privacy details</a></p>
     <button value="yes">Allow analytics</button>
     <button value="no">Decline</button>
   </div>
