@@ -92,6 +92,13 @@
     .closing { padding: clamp(26px, 5vw, 48px); background: linear-gradient(120deg, #182e43, #111c2b); border: 1px solid var(--line); border-radius: 24px; }
     .closing .actions { margin-bottom: 0; }
     .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; border-top: 1px solid var(--line); margin-top: 52px; padding-top: 22px; color: var(--muted); font-size: .88rem; }
+    .reading-card { display: flex; flex-direction: column; align-items: flex-start; }
+    .reading-card .btn { margin-top: auto; }
+    .reading-card p { margin-bottom: 20px; }
+    .fiction-card { display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 16px; align-items: start; }
+    .fiction-card img { display: block; width: 100%; height: auto; border-radius: 7px; }
+    .fiction-card p { margin-bottom: 12px; }
+    .reading-subtitle { margin-top: 32px; }
     @media (max-width: 820px) {
       .hero { grid-template-columns: 1fr; }
       .portrait { max-width: 460px; width: 100%; justify-self: center; }
@@ -133,6 +140,7 @@
           <div class="actions">
             <a class="btn btn-primary" href="#philosophy">Explore the philosophy</a>
             <a class="btn" href="#research">See the research status</a>
+            <a class="btn" href="#books">Explore the LYRA books</a>
           </div>
           <p class="note">Research and early prototypes in development. The long-term companion described here is a vision.</p>
         </div>
@@ -255,8 +263,55 @@
         <p class="disclaimer"><strong>Research boundary:</strong> LYRA is not a generally available companion. The project makes no claim of consciousness, sentience, solved AI alignment or demonstrated long-term human outcomes.</p>
       </section>
 
+      <section id="books" aria-labelledby="books-title">
+        <p class="kicker">05 · The LYRA library</p>
+        <h2 id="books-title">Explore the ideas behind LYRA.</h2>
+        <p class="intro">The published LYRA books offer three ways to explore the philosophy: applying it to everyday life, considering the experience of growing alongside intelligence, and examining the cognitive architecture that guides the research.</p>
+        <div class="grid">
+          <article class="card reading-card">
+            <span class="num">01 / Practical philosophy</span>
+            <h3>The LYRA Operating Manual</h3>
+            <p>Explore the principles of agency, reflection and growth through life's decisions, relationships, challenges and opportunities.</p>
+            <a class="btn btn-primary" href="https://www.amazon.com/dp/B0H7QR6VRR" aria-label="View The LYRA Operating Manual on Amazon">View on Amazon →</a>
+          </article>
+          <article class="card reading-card">
+            <span class="num">02 / Human experience</span>
+            <h3>Experience Architecture</h3>
+            <p>Explore how the design of interactions and experiences could support understanding, continuity and human growth over time.</p>
+            <a class="btn" href="https://www.amazon.com/dp/B0HDQ731LF" aria-label="View Experience Architecture on Amazon">View on Amazon →</a>
+          </article>
+          <article class="card reading-card">
+            <span class="num">03 / Technical foundations</span>
+            <h3>Cognitive Architecture</h3>
+            <p>Explore the design of a constitutional mind and the architectural principles behind LYRA's ongoing cognitive intelligence research.</p>
+            <a class="btn" href="https://www.amazon.com/dp/B0HD1BWM52" aria-label="View Cognitive Architecture on Amazon">View on Amazon →</a>
+          </article>
+        </div>
+        <p class="note">These books explore philosophy and architectural design; they do not establish that the complete companion or its intended capabilities have been implemented.</p>
+        <h3 class="reading-subtitle">Related fiction by J. C. Rix</h3>
+        <p class="intro">Explore questions of responsibility, resilience and choice through the worlds of Rix Interactive.</p>
+        <div class="two">
+          <article class="card fiction-card">
+            <img src="cover.png" alt="Cover of Chronicles: The Learning Rift" loading="lazy">
+            <div>
+              <h3>Chronicles: The Learning Rift</h3>
+              <p>Science fiction about understanding interdependent systems and making difficult choices when civilization's infrastructure fails.</p>
+              <a href="chronicles-the-learning-rift.html">Explore the novel →</a>
+            </div>
+          </article>
+          <article class="card fiction-card">
+            <img src="AwakeningLeyLines.png" alt="Cover of Awakening Ley Lines" loading="lazy">
+            <div>
+              <h3>Awakening Ley Lines</h3>
+              <p>Science fantasy exploring power, responsibility and the consequences of choices that shape humanity's future.</p>
+              <a href="https://www.amazon.com/dp/B0HB18STLB">View on Amazon →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
       <section id="vision" aria-labelledby="vision-title">
-        <p class="kicker">05 · Our vision</p>
+        <p class="kicker">06 · Our vision</p>
         <h2 id="vision-title">A companion for growth throughout life.</h2>
         <p class="intro">The LYRA Vision imagines a person encountering her early in life and growing through decades of choices, relationships, challenges and discoveries. Over time, the goal is a more resilient, thoughtful and independent person. If they need LYRA less because they have grown wiser, she has fulfilled her purpose.</p>
         <div class="closing">
