@@ -1,0 +1,52 @@
+.research {
+  --ice: #a8daff;
+  --rule: 1px solid #99caff45;
+}
+.research a, .research small, .research em { color: var(--ice); }
+.research small { display: block; letter-spacing: .12em; text-transform: uppercase; }
+.research a:hover { color: white; text-decoration: underline; }
+.journal-head, .entries article, .topics dl {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+.research .journal-head h1 { font-size: clamp(2.5rem,6vw,5.4rem); }
+.journal-head em { display: block; }
+.portrait-window {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  border: var(--rule);
+  border-radius: 48% 48% 4px 4px;
+}
+.research .portrait-window img {
+  position: absolute;
+  width: 230%;
+  max-width: none;
+  left: -65%;
+  top: -5%;
+  height: auto;
+}
+.research section, .further, .prose {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: var(--rule);
+}
+.entries article { grid-template-columns: 1fr 3fr; align-items: start; margin-top: 2rem; }
+.entries time { display: block; margin-top: .6rem; color: #bbcad8; }
+.research h3 { font: 400 2rem/1.15 Georgia, serif; margin: 0; }
+.topics dl { grid-template-columns: repeat(2,1fr); gap: 2rem; margin: 2rem 0; }
+.topics dt { color: var(--ice); font: 1.4rem Georgia, serif; }
+.topics dd { margin: .5rem 0 0; line-height: 1.6; }
+.entry { max-width: 46rem; margin: auto; }
+.entry header small { margin-top: 3rem; }
+.research .entry h1 { font-size: clamp(2.6rem,7vw,5rem); }
+.research .prose p { font: 1.22rem/1.75 Georgia, serif; max-width: none; margin: 1.25rem 0; }
+.research .prose h2 { margin-top: 2.6rem; font-size: 2rem; }
+.prose blockquote { margin: 2rem 0; padding-left: 1.3rem; border-left: 2px solid var(--ice); color: var(--ice); font: italic 1.55rem/1.5 Georgia, serif; }
+@media (max-width: 720px) {
+  .journal-head, .entries article, .topics dl { grid-template-columns: 1fr; gap: 1.4rem; }
+  .portrait-window { width: 55%; margin: auto; }
+  .research .prose p { font-size: 1.12rem; }
+}
