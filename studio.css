@@ -49,8 +49,24 @@ body.rix {margin:0 auto; width:100%; max-width:none; min-height:100vh; backgroun
 .studio a.action:hover {background:white}
 .studio .volume {grid-template-columns:minmax(190px,30%) 1fr}
 .volume img {max-height:330px;object-fit:contain}
-.studio .binding {display:grid;align-content:center;margin:auto;width:min(100%,205px);aspect-ratio:2/3;background:radial-gradient(circle at 45% 0,var(--wash),transparent 80%),#0c1726;border:1px solid #ffffff43;border-left:6px double #ffffff35;box-shadow:6px 6px #ffffff10;padding:1rem;text-align:center;color:white;font:1.55rem/1.08 Georgia,serif;overflow-wrap:anywhere}
-.binding span {font:600 .7rem system-ui;letter-spacing:.18em;color:#c9f1ff;margin-bottom:1rem}
+.reading-card > img, .author-books img {
+  display: block;
+  width: min(100%, 174px);
+  height: auto;
+  margin: 0 auto 1.2rem;
+  border-radius: 6px;
+  box-shadow: 0 10px 24px #0006;
+}
+.author-books {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+  text-align: center;
+}
+.volume img[width] { height: auto; }
 .studio .text {max-width:68ch;margin:2rem auto}
 .studio .text h2 {margin-top:2rem;font-size:2rem}
 .studio .panorama {width:100%;max-height:55vh;object-fit:cover;border-radius:1rem}
